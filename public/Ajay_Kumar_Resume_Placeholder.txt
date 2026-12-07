@@ -1,0 +1,12 @@
+AJAY KUMAR MOKSHAGUNDAM — RESUME PLACEHOLDER
+=============================================
+
+This is a placeholder file for Ajay Kumar Mokshagundam's PDF resume.
+
+To replace this with your actual PDF resume:
+1. Place your PDF file in the `public/` folder (e.g., `public/Ajay_Kumar_Mokshagundam_Resume.pdf`).
+2. Open `src/data/portfolioData.js`.
+3. Update `RESUME_CONFIG`:
+   - Set `isPlaceholder: false`
+   - Set `url: '/Ajay_Kumar_Mokshagundam_Resume.pdf'`
+   - Set `fileName: 'Ajay_Kumar_Mokshagundam_Resume.pdf'`
