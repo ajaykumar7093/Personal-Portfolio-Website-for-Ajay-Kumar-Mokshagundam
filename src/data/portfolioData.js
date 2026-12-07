@@ -30,10 +30,10 @@ export const PERSONAL_INFO = {
 
 export const RESUME_CONFIG = {
   isPlaceholder: true,
-  url: '/Ajay_Kumar_Resume_Placeholder.txt',
+  url: `${import.meta.env.BASE_URL}Ajay_Kumar_Resume_Placeholder.txt`,
   fileName: 'Ajay_Kumar_Resume_Placeholder.txt',
   instructions:
-    'Place your PDF resume in the public/ directory (for example: public/Ajay_Kumar_Mokshagundam_Resume.pdf) and set RESUME_CONFIG.isPlaceholder = false in src/data/portfolioData.js.',
+    'Place your PDF resume in the public/ directory (for example: public/Ajay_Kumar_Mokshagundam_Resume.pdf) and update RESUME_CONFIG in src/data/portfolioData.js using `${import.meta.env.BASE_URL}Ajay_Kumar_Mokshagundam_Resume.pdf` with isPlaceholder: false.',
 };
 
 export const CONTACT_CONFIG = {
